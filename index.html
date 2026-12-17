@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Конференция «Цифровая энергетика 2026» — CSS Grid</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="conf">
+        <!-- Шапка конференции -->
+        <header class="conf__header">
+            <h1 class="conf__title">Цифровая энергетика 2026</h1>
+            <p class="conf__subtitle">12–14 ноября · Москва · Технопарк «Сколково»</p>
+        </header>
+
+        <!-- Программа по дням -->
+        <main class="conf__program">
+            <h2 class="conf__section-title">Программа</h2>
+
+            <section class="program-grid">
+                <article class="program-day program-day--keynote">
+                    <h3 class="program-day__name">День 1 · Пленарное заседание</h3>
+                    <ul class="program-day__list">
+                        <li class="program-day__item">09:00 — Открытие конференции</li>
+                        <li class="program-day__item">10:00 — Интеллектуальные сети</li>
+                        <li class="program-day__item">12:00 — Цифровые подстанции</li>
+                    </ul>
+                </article>
+
+                <article class="program-day">
+                    <h3 class="program-day__name">День 2 · Секции</h3>
+                    <ul class="program-day__list">
+                        <li class="program-day__item">10:00 — SCADA и телеметрия</li>
+                        <li class="program-day__item">13:00 — Кибербезопасность АСУ ТП</li>
+                        <li class="program-day__item">15:00 — Цифровые двойники</li>
+                    </ul>
+                </article>
+
+                <article class="program-day">
+                    <h3 class="program-day__name">День 3 · Воркшопы</h3>
+                    <ul class="program-day__list">
+                        <li class="program-day__item">10:00 — Практикум по Grid Layout</li>
+                        <li class="program-day__item">13:00 — Разбор реальных кейсов</li>
+                        <li class="program-day__item">16:00 — Закрытие</li>
+                    </ul>
+                </article>
+            </section>
+        </main>
+
+        <!-- Спикеры -->
+        <aside class="conf__speakers">
+            <h2 class="conf__section-title">Спикеры</h2>
+            <div class="speakers-grid">
+                <article class="speaker-card">
+                    <h3 class="speaker-card__name">Иванов И. И.</h3>
+                    <p class="speaker-card__role">Профессор, д.т.н.</p>
+                </article>
+                <article class="speaker-card">
+                    <h3 class="speaker-card__name">Петрова А. С.</h3>
+                    <p class="speaker-card__role">Руководитель отдела АСУ ТП</p>
+                </article>
+                <article class="speaker-card">
+                    <h3 class="speaker-card__name">Сидоров П. В.</h3>
+                    <p class="speaker-card__role">Архитектор цифровых подстанций</p>
+                </article>
+                <article class="speaker-card">
+                    <h3 class="speaker-card__name">Кузнецова Е. М.</h3>
+                    <p class="speaker-card__role">Специалист по кибербезопасности</p>
+                </article>
+            </div>
+        </aside>
+
+        <!-- Регистрация -->
+        <section class="conf__registration">
+            <h2 class="conf__section-title">Регистрация</h2>
+            <div class="registration-bar">
+                <p class="registration-bar__info">Осталось мест: 42 из 300</p>
+                <a class="registration-bar__btn" href="#register">Зарегистрироваться</a>
+            </div>
+        </section>
+
+        <!-- Подвал -->
+        <footer class="conf__footer">
+            <p class="conf__footer-text">© 2026 Цифровая энергетика. Оргкомитет: org@conf-energy.ru</p>
+        </footer>
+    </div>
+</body>
+</html>
